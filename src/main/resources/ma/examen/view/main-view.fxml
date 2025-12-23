@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="ma.examen.controller.MainController">
+
+    <top>
+        <MenuBar>
+            <Menu text="Gestion">
+                <MenuItem text="Filières" onAction="#openFiliere"/>
+                <MenuItem text="Étudiants" onAction="#openEleve"/>
+                <MenuItem text="Cours" onAction="#openCours"/>
+            </Menu>
+        </MenuBar>
+    </top>
+
+    <center>
+        <Label text="Bienvenue dans la gestion académique"
+               style="-fx-font-size:16"/>
+    </center>
+
+</BorderPane>
+
+
+

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ma.examen.controller.CoursController">
+
+    <Label text="Gestion des Cours" style="-fx-font-size:16"/>
+
+    <TextField fx:id="codeField" promptText="Code"/>
+    <TextField fx:id="intituleField" promptText="Intitulé"/>
+
+    <Button text="Ajouter Cours" onAction="#addCours"/>
+
+    <TableView fx:id="tableCours">
+        <columns>
+            <TableColumn fx:id="codeCol" text="Code"/>
+            <TableColumn fx:id="intituleCol" text="Intitulé"/>
+        </columns>
+    </TableView>
+
+</VBox>

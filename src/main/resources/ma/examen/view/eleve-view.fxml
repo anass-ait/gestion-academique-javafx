@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ma.examen.controller.EleveController">
+
+    <Label text="Gestion des Étudiants" style="-fx-font-size:16"/>
+
+    <TextField fx:id="matriculeField" promptText="Matricule"/>
+    <TextField fx:id="nomField" promptText="Nom"/>
+    <TextField fx:id="prenomField" promptText="Prénom"/>
+    <TextField fx:id="emailField" promptText="Email"/>
+
+    <ComboBox fx:id="filiereCombo" promptText="Filière"/>
+
+    <Button text="Ajouter Étudiant" onAction="#addEleve"/>
+
+    <TableView fx:id="tableEleve">
+        <columns>
+            <TableColumn fx:id="matriculeCol" text="Matricule"/>
+            <TableColumn fx:id="nomCol" text="Nom"/>
+            <TableColumn fx:id="prenomCol" text="Prénom"/>
+            <TableColumn fx:id="emailCol" text="Email"/>
+        </columns>
+    </TableView>
+
+</VBox>

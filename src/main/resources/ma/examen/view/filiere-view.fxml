@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ma.examen.controller.FiliereController">
+
+    <Label text="Gestion des Filières" style="-fx-font-size:16"/>
+
+    <TextField fx:id="codeField" promptText="Code"/>
+    <TextField fx:id="nomField" promptText="Nom"/>
+    <TextArea fx:id="descField" promptText="Description"/>
+
+    <Button text="Ajouter" onAction="#addFiliere"/>
+
+    <TableView fx:id="tableFiliere">
+        <columns>
+            <TableColumn fx:id="codeCol" text="Code"/>
+            <TableColumn fx:id="nomCol" text="Nom"/>
+            <TableColumn fx:id="descCol" text="Description"/>
+        </columns>
+    </TableView>
+
+</VBox>
